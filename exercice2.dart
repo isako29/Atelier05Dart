@@ -17,4 +17,8 @@ void main() {
   } catch (e) {
     // Capture de toute autre exception
     print("Une erreur inattendue s'est produite : $e");
-  } 
+  } finally {
+    // Bloc exécuté dans tous les cas
+    print("Fin d'opération");
+  }
+}
